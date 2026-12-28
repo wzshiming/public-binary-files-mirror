@@ -1,0 +1,85 @@
+api.github.com/repos/Vigilans/cri-dockerd/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+api.github.com/repos/dtapps/kai/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+api.github.com/repos/google/cadvisor/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+api.github.com/repos/kubernetes-sigs/kind/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+api.github.com/repos/kubesphere/kubekey/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+api.github.com/repos/rfmoz/grafana-dashboards/** # GitHub API：条款限制超额访问，不建议匿名公开代理 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+apps.nextcloud.com/** # 未找到 API 数据的许可条款 | https://docs.nextcloud.com/server/stable/developer_manual/app_publishing_maintenance/publishing.html
+apt.bell-sw.com/** # 有条件许可：Liberica JDK 为开源软件；EULA 再分发条款未核实 | https://docs.bell-sw.com/liberica-jdk/10/legal/eula
+cef-builds.spotifycdn.com/** # 有条件许可：BSD，内含 Chromium 第三方许可证 | https://raw.githubusercontent.com/chromiumembedded/cef/master/LICENSE.txt
+codeload.github.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+community-extensions.duckdb.org/** # 有条件许可：每个扩展各自的开源许可证，需逐个核对 | https://duckdb.org/community_extensions/documentation
+cygwin.com/** # 有条件许可：GPL 等，分发二进制须能提供源码 | https://cygwin.com/licensing.html
+desktop.docker.com/** # 订阅协议禁止分发 | https://www.docker.com/legal/docker-subscription-service-agreement/
+download.docker.com/linux/** # 有条件许可：Moby 为 Apache-2.0；条款禁止未授权的商业镜像和过量传输，仓库内其他包未核实 | https://www.docker.com/legal/docker-terms-service/
+downloadarchive.documentfoundation.org/libreoffice/** # 有条件许可：MPL-2.0，须告知源码获取方式 | https://www.libreoffice.org/about-us/licenses/
+downloads.claude.ai/** # 保留所有权利 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+downloads.cursor.com/** # 条款未授予再分发权 | https://cursor.com/terms-of-service
+extensions.duckdb.org/** # 有条件许可：DuckDB 为 MIT；没有明确的第三方镜像许可 | https://raw.githubusercontent.com/duckdb/duckdb/main/LICENSE
+fedorapeople.org/groups/virt/virtio-win/** # 有条件许可：驱动源码 BSD-3；ISO 内其他组件未核实（把握低） | https://raw.githubusercontent.com/virtio-win/kvm-guest-drivers-windows/master/LICENSE
+gist.github.com/wzshiming/188e54d0b879724d387227d735a84470/** # gist 未声明许可证 | https://gist.github.com/wzshiming/188e54d0b879724d387227d735a84470
+github.com/1CatAI/1CatRT/** # 有条件许可：MITNC-1.0自定义:须附声明及第2节;禁止向Anthropic及其关联方提供 | https://raw.githubusercontent.com/1CatAI/1catrt/main/LICENSE
+github.com/AndVM-Dev/AndVM/** # 无许可证(no license) | https://github.com/andvm-dev/andvm
+github.com/Buwrt/githup/** # 无许可证(no license)(仅列出第三方组件许可) | https://github.com/buwrt/githup
+github.com/CCareaga/chrislib/** # 无许可证(no license) | https://github.com/ccareaga/chrislib
+github.com/CharcherGit/pokebonk-app/** # 无许可证(no license);且为宝可梦同人游戏 | https://github.com/charchergit/pokebonk-app
+github.com/FongMi/Release/** # 无许可证(no license) | https://github.com/FongMi/Release
+github.com/HuangZhuoRui/LocationSpoofer/** # 现行版本闭源专有,未经书面许可禁止再分发 | https://raw.githubusercontent.com/huangzhuorui/LocationSpoofer/main/LICENSE
+github.com/KwaiVGI/LivePortrait/** # 有条件许可：代码MIT;依赖的InsightFace模型仅限非商业研究(现为KlingAIResearch/LivePortrait) | https://raw.githubusercontent.com/KlingAIResearch/LivePortrait/main/LICENSE
+github.com/Link2theWorld/Mintaria/** # 专有闭源软件,未见再分发授权 | https://github.com/link2theworld/mintaria
+github.com/LunarWerxs/SageThumbs-2k/** # 自定义许可:未经书面许可禁止再分发或为第三方托管 | https://raw.githubusercontent.com/LunarWerxs/SageThumbs-2k/main/.github/LICENSE.md
+github.com/NVIDIA-RTX/Streamline/** # 有条件许可：源码MIT式,但发布包含DLSS等NVIDIA DLL及Nsight组件另有许可(包内文件未逐一核实),建议从严 | https://raw.githubusercontent.com/NVIDIA-RTX/Streamline/main/license.txt
+github.com/NVIDIA/DLSS/** # NVIDIA SDK许可:禁止将SDK作为独立产品分发 | https://raw.githubusercontent.com/NVIDIA/DLSS/main/LICENSE.txt
+github.com/Niko1221/Strata/** # 有条件许可：MIT;模型另行下载且各有许可,发布的CUDA引擎包是否内含NVIDIA运行库未核实;含Qwen许可数据 | https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md
+github.com/Project-HAMi/ascend-device-plugin/** # 无许可证(no license):仓库根目录未见LICENSE,README仅有FOSSA徽章(主项目HAMi为Apache-2.0,可复核) | https://github.com/Project-HAMi/ascend-device-plugin
+github.com/Rudrabha/Wav2Lip/** # 无LICENSE文件;README限个人/研究/非商业且未授予再分发 | https://github.com/Rudrabha/Wav2Lip
+github.com/RustingStudio/RustingStrata/** # 有条件许可：RustingStrata License 1.0:须附许可署名,禁止售卖本体 | https://raw.githubusercontent.com/RustingStudio/RustingStrata/main/LICENSE.md
+github.com/STC214/L4D2Fix_DXVK_L4N_/** # 无许可证(no license);发布包还含VC运行库、Everything等第三方件 | https://github.com/stc214/l4d2fix_dxvk_l4n_
+github.com/ShumaMeme/MeKit/** # 有条件许可：自定义条款:允许保持原包分享,禁止转售、改包再发布及商用 | https://github.com/shumameme/mekit
+github.com/advanced-lvl-up/Rx470-Vega10-Rx580-gfx803-gfx900-fix-AMD-GPU/** # 无许可证(no license) | https://github.com/advanced-lvl-up/RX470-Vega10-RX580-gfx803-gfx900-fix-AMD-GPU
+github.com/bubuyier520/yierbubu-releases/** # 无许可证(no license) | https://github.com/bubuyier520/yierbubu-releases
+github.com/chingyim/clack-clack/** # 无许可证(no license) | https://github.com/chingyim/clack-clack
+github.com/dtapps/allinssl_plugins/** # 无许可证(no license) | https://github.com/dtapps/allinssl_plugins
+github.com/feiyuaq/mzzj/** # 无许可证;README称软件权利归原作者/官方 | https://github.com/feiyuaq/mzzj
+github.com/feiyuaq/zcfsrf/** # 无许可证;版权归米欧信息科技,所称授权仅针对该仓库 | https://github.com/feiyuaq/zcfsrf
+github.com/google-antigravity/antigravity-cli/** # 无开源许可;受Google服务条款约束,未授予再分发 | https://antigravity.google/terms
+github.com/hezhixin15/DLSS5-Swapper-Chinese/** # 新增部分仅限非商业;安装包使用NVIDIA专有nvngx_dlssnr.dll且未获再授权 | https://raw.githubusercontent.com/hezhixin15/DLSS5-Swapper-Chinese/main/THIRD_PARTY_NOTICES.md
+github.com/intel/xess/** # 有条件许可：Intel许可:仅可不修改地分发二进制并附声明,禁止逆向 | https://raw.githubusercontent.com/intel/xess/main/LICENSE.txt
+github.com/jialmaster/SillyDroid/** # 有条件许可：PolyForm Noncommercial 1.0.0:仅限非商业 | https://github.com/JialMaster/SillyDroid
+github.com/jingh12312-rgb/bailong-desktop-pet/** # README声明未指定开源许可,不授予再分发 | https://github.com/jingh12312-rgb/bailong-desktop-pet
+github.com/koderover/zadig/** # 有条件许可：Apache-2.0附加条件:商业利用/分发给其他公司须事先许可 | https://raw.githubusercontent.com/koderover/zadig/main/LICENSE
+github.com/langgenius/dify/** # 有条件许可：修改版Apache-2.0:多租户服务需授权,不得去除Logo/版权 | https://raw.githubusercontent.com/langgenius/dify/main/LICENSE
+github.com/linghaoSu/dc-prototype-agent/** # 源码Apache-2.0,但发布的agent镜像tar内装Claude Code、Codex、Cursor CLI、Antigravity CLI等第三方程序(含专有) | https://raw.githubusercontent.com/linghaoSu/dc-prototype-agent/main/deploy/agent-image/Dockerfile
+github.com/ltaoo/wx_channels_download/** # 有条件许可：MIT+Commons Clause:禁止售卖 | https://raw.githubusercontent.com/ltaoo/wx_channels_download/main/LICENSE
+github.com/mr-Native/PSWloader/** # 有条件许可：PolyForm Noncommercial 1.0.0为主,部分GPL | https://github.com/mr-native/PSWLoader
+github.com/obsidianmd/obsidian-releases/** # Obsidian服务条款禁止分发软件 | https://obsidian.md/terms
+github.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+github.com/octocat/Spoon-Knife/** # 无许可证(no license) | https://github.com/octocat/Spoon-Knife
+github.com/openecos-projects/ics55_ecos_sram/** # 无许可证(no license) | https://github.com/openecos-projects/ics55_ecos_sram
+github.com/phracker/MacOSX-SDKs/** # 无许可证;内容为Apple Xcode SDK | https://github.com/phracker/MacOSX-SDKs
+github.com/sdli1995/dlssg_for_sm86/** # 源码MIT,但发布含原样NVIDIA DLL及衍生内核,未获再授权 | https://github.com/sdli1995/dlssg_for_sm86
+github.com/sfumato-ai/tela/** # 有条件许可：BUSL-1.1:可再分发但须显著展示许可,生产使用受限 | https://raw.githubusercontent.com/sfumato-ai/tela/main/LICENSE
+github.com/skuza-oss/vodka-runtimes/** # 无许可证(no license) | https://github.com/skuza-oss/vodka-runtimes
+github.com/skuza-oss/vodka/** # 页面返回HTTP 451(因法律原因不可访问),无法取得许可 | https://github.com/skuza-oss/vodka
+github.com/skyhonghong1/RepoFetch/** # 无许可证(no license) | https://github.com/skyhonghong1/repofetch
+github.com/trcrsired/windows-msvc-sysroot/** # LICENSE为微软Visual Studio许可条款,仅指定可分发代码可再分发 | https://github.com/trcrsired/windows-msvc-sysroot/blob/main/LICENSE
+github.com/wei-la-ya/QQBot/** # 无许可证(no license) | https://github.com/wei-la-ya/qqbot
+github.com/xeKapw/AzurPromilia-AutoPilot/** # 无许可证(no license) | https://github.com/xekapw/azurpromilia-autopilot
+github.com/xororz/local-dream/** # 有条件许可：CC BY-NC 4.0:仅限非商业并署名 | https://raw.githubusercontent.com/xororz/local-dream/master/LICENSE
+github.com/yetone/magpie-releases/** # 无许可证(no license) | https://github.com/yetone/magpie-releases
+grype.anchore.io/** # 未找到漏洞库的许可条款 | https://oss.anchore.com/docs/guides/vulnerability/database/
+mirrors.tuna.tsinghua.edu.cn/github-release/kubernetes/minikube/** # 有条件许可：文件 Apache-2.0；TUNA 站点条款未找到，属于镜像的镜像 | https://mirrors.tuna.tsinghua.edu.cn/help/github-release/
+nvidia.github.io/libnvidia-container/** # 有条件许可：源码 Apache-2.0；仓库页面标注 All rights reserved | https://raw.githubusercontent.com/NVIDIA/libnvidia-container/main/LICENSE
+osv-vulnerabilities.storage.googleapis.com/** # 有条件许可：按数据源不同（含 CC-BY、CC-BY-SA、CC-BY-NC-ND），须署名且限非商业 | https://google.github.io/osv.dev/data/
+pypi.org/simple/** # 有条件许可：官方建议自建缓存，但禁止过量自动访问 | https://docs.pypi.org/api/
+raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/** # 有条件许可：AMD许可:仅限未逆向的二进制形式分发并附版权与许可声明(部分文件为MIT式) | https://raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/main/docs/license.md
+raw.githubusercontent.com/NVIDIA/DLSS/** # NVIDIA SDK许可:禁止将SDK作为独立产品分发 | https://raw.githubusercontent.com/NVIDIA/DLSS/main/LICENSE.txt
+raw.githubusercontent.com/burcinkaplan/cAdvisor/** # 无许可证(no license) | https://github.com/burcinkaplan/cadvisor
+raw.githubusercontent.com/cilium/charts/** # 有条件许可：charts仓库无LICENSE;内容为Apache-2.0的Cilium打包chart(推断,链接为主仓库许可) | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
+raw.githubusercontent.com/koyeb/koyeb-docker-compose/** # 无许可证(no license) | https://github.com/koyeb/koyeb-docker-compose
+raw.githubusercontent.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+raw.githubusercontent.com/skuza-oss/vodka/** # 页面返回HTTP 451(因法律原因不可访问),无法取得许可 | https://github.com/skuza-oss/vodka
+raw.githubusercontent.com/wzshiming/daocloud-mirror-speed-up/** # 无许可证(no license) | https://github.com/wzshiming/daocloud-mirror-speed-up
+storage.googleapis.com/antigravity-public/** # Google 服务条款禁止分发 | https://antigravity.google/terms
+storage.googleapis.com/minikube/** # 有条件许可：Apache-2.0；ISO/preload 内含的第三方软件另有义务 | https://raw.githubusercontent.com/kubernetes/minikube/master/LICENSE
+www.cygwin.com/** # 有条件许可：GPL 等，分发二进制须能提供源码 | https://cygwin.com/licensing.html
